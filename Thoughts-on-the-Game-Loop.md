@@ -20,7 +20,7 @@ core.draw calls-> level.draw calls-> entities.draw
 And the entities know the details of everything in the level, which is useful for abilities which alter the level.
 
 
-# # Notes
+## Notes
 So the tricky thing is that the main menu to select stuff will need a core, and the physical engine needs a core. Theoretically it should be simple to implement if the level can contain either core.
 
 Core_Menu -> checks for mouse clicks on buttons
