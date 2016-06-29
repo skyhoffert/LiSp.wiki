@@ -1,22 +1,18 @@
 The loop of the program will probably differ from this, especially if it incorporates multi-threading, but this is roughly what needs to happen each loop of the game.
 
 
-Program begins ->
+Program begins, settings loaded from save file, frame is created, panel for drawing is created ->
 
-Settings loaded from settings file ->
 
-Frame and drawing panel are created ->
+core.actions calls-> level.actions calls-> entities.actions
 
-Load images for main menu ->
+And the entities know the details of everything in the level, which is useful for abilities which alter the level.
 
-Enter Menu Stage ->
 
-Loop: Check for click on button -> render screen ->
-OnClick: Change stage to whichever was selected
+So the tricky thing is that the main menu to select stuff will need a core, and the physical engine needs a core. Theoretically it should be simple to implement if the level can contain either core.
+Core_Menu -> checks for mouse clicks on buttons
+Core_Physics -> does physics stuff
 
-Load images for new stage ->
+So different games will have different Core_Physics overriding classes? Like Core_Physics_Space?
 
-Enter new stage ->
-
-Loop: physics -> render -> loop
-
+More thought should be done on this.
