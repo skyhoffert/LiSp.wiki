@@ -4,7 +4,7 @@ The loop of the program will probably differ from this, especially if it incorpo
 Program begins, settings loaded from save file, frame is created, panel for drawing is created ->
 
 
-(Before both of these things)
+(Before actions)
 
 core.processinput calls-> level.processinput calls-> entities.processinput
 
