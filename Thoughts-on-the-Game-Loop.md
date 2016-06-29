@@ -4,7 +4,12 @@ The loop of the program will probably differ from this, especially if it incorpo
 Program begins, settings loaded from save file, frame is created, panel for drawing is created ->
 
 
+(At a certain rate)
+
 core.actions calls-> level.actions calls-> entities.actions
+
+(At a possibly different rate)
+core.draw calls-> level.draw calls-> entities.draw
 
 And the entities know the details of everything in the level, which is useful for abilities which alter the level.
 
