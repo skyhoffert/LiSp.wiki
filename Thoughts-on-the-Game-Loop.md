@@ -4,13 +4,13 @@ Program begins, settings loaded from save file, frame is created, panel for draw
 This will all be in one thread, happening in sequence. This thins out the complexity of everything involved. Since this is just a 2D engine, modern processors will be plenty fast enough to run the program at a reasonable rate.
 
 >(Before actions)  
->engine.processinput calls-> level.processinput calls-> entities.processinput
+>main.processinput calls-> level.processinput calls-> entities.processinput
 >
 >(At a certain rate)  
->engine.actions calls-> level.actions calls-> entities.actions
+>main.actions calls-> level.actions calls-> entities.actions
 >
 >(At a possibly different rate)  
->engine.draw calls-> level.draw calls-> entities.draw
+>main.draw calls-> level.draw calls-> entities.draw
 
 And the entities know the details of everything in the level, which is useful for abilities which alter the level.
 
