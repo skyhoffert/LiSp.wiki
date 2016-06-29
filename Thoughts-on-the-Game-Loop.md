@@ -11,7 +11,12 @@ Load images for main menu ->
 
 Enter Menu Stage ->
 
- ^ Check for click on button -> render screen -> \/
+Loop: Check for click on button -> render screen ->
+OnClick: Change stage to whichever was selected
 
- | < --------------------------------------------
+Load images for new stage ->
+
+Enter new stage ->
+
+Loop: physics -> render -> loop
 
