@@ -1,6 +1,3 @@
-The loop of the program will probably differ from this, especially if it incorporates multi-threading, but this is roughly what needs to happen each loop of the game.
-
-
 ## Program Flow
 Program begins, settings loaded from save file, frame is created, panel for drawing is created ->
 
