@@ -4,6 +4,10 @@ The loop of the program will probably differ from this, especially if it incorpo
 Program begins, settings loaded from save file, frame is created, panel for drawing is created ->
 
 
+(Before both of these things)
+
+core.processinput calls-> level.processinput calls-> entities.processinput
+
 (At a certain rate)
 
 core.actions calls-> level.actions calls-> entities.actions
